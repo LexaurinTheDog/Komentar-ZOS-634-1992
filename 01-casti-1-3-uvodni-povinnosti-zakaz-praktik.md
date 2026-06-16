@@ -1005,6 +1005,15 @@ Ustanovení je stručné a zdánlivě bezbřehé. Jeho výklad však vychází z
 
 Zákaz diskriminace **nezahrnuje legitimní diferenciaci** — rozdíly v ceně dle objemu odběru, sezónní akce, slevy pro studenty/seniory, klientské programy atp. jsou přípustné, slouží-li legitimnímu cíli a jsou proporcionální (test podle § 7 antidiskriminačního zákona).
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 As 49/2007 - 43](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/253798) — 8. 11. 2007
+  > „Diskriminací spotřebitele ve smyslu ustanovení § 6 zákona č. 634/1992 Sb., o ochraně spotřebitele, je třeba rozumět obchodní praktiky, které při srovnatelných transakcích nedůvodně zvýhodňují některé spotřebitele před jinými. … Samotný zákaz diskriminace spotřebitele má za účel odstranit praktiky zvýhodňující některé spotřebitele před jinými"
+- *NSS* [6 A 88/2020 - 42](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/704830) — 20. 9. 2022
+  > „Ustanovení § 6 zákona č. 634/1992 Sb., o ochraně spotřebitele, zakazuje diskriminaci spotřebitele při prodeji výrobků a poskytování služeb i z jiných důvodů než pouze těch, které jsou vyjmenovány v zákoně č. 198/2009 Sb., o rovném zacházení a o právních prostředcích ochrany před diskriminací"
+- *NSS* [4 As 1/2014 - 28](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/632844) — 30. 10. 2014
+  > „Diskriminací spotřebitele podle § 6 zákona č. 634/1992 Sb., o ochraně spotřebitele, je třeba rozumět takové obchodní praktiky, které při srovnatelných transakcích nedůvodně znevýhodňují některé spotřebitele před jinými"
+
 #### F. Kazuistika
 
 **1. Modelová situace.** Provozovatel restaurace odmítne obsloužit dvojici romských hostů se slovy „je obsazeno", ačkoli polovina stolů je volná a jiné příchozí hosty bez rezervace personál usadí. Hosté si pořídí zvukový záznam a fotografie sálu a incident oznámí ČOI; zvažují i civilní žalobu. Účastníci: provozovatel (prodávající), odmítnutí hosté (spotřebitelé), ČOI. Důkazy: záznam komunikace, fotografie obsazenosti, svědectví dalších hostů, rezervační kniha, případně výsledek situačního testování.
@@ -1160,6 +1169,11 @@ Výrobky určené pro humanitární účely jsou vyloučeny z obchodu: nesmí se
 
 § 8a doplňuje úpravu **jistoty** pro majitele práva duševního vlastnictví, který podává podnět ke kontrole — proti zneužívání podnětů (typicky soutěžními subjekty).
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [30 A 147/2019 - 43](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/418510) — 10. 6. 2020
+  > „Pokud tedy žalobkyně ve vozidle, které bylo umístěno bezprostředně u prodejních stánků žalobkyně, skladovala své zboží …, jde o součást její provozovny a žalobkyni tíží objektivní odpovědnost za porušení právních předpisů při její podnikatelské činnosti"
+
 #### F. Kazuistika
 
 **1. Modelová situace.** ČOI s celním úřadem provede kontrolu stánku na tržnici: v prodejní části i v uzamčeném zázemí nalezne 300 kusů textilu s logy zaměnitelnými s registrovanými ochrannými známkami světových značek. Prodejce tvrdí, že zboží v zázemí „není určeno k prodeji" a že o padělcích nevěděl — nakoupil je „s doklady" od velkoobchodu. Důkazy: kontrolní protokol, zajištěné zboží, vyjádření majitelů ochranných známek k pravosti, nabývací doklady, fotodokumentace umístění zboží.
@@ -1221,6 +1235,13 @@ Zákaz dle § 8 pokrývá celý řetězec nakládání: nabízení, prodej i pou
 > **Vztah k § 2161 odst. 1 OZ:** Návod a informace o použití jsou součástí **vlastností**, které věc musí mít. Jejich neposkytnutí zakládá vadu věci ve smyslu § 2099 a § 2161 odst. 1 OZ.
 
 > **Vazba na zákon č. 102/2001 Sb., o obecné bezpečnosti výrobků:** Informační povinnost dle § 9 ZOS se prolíná s povinnostmi výrobce/distributora podle obecného zákona o bezpečnosti — zejména § 5 zákona č. 102/2001 Sb. (povinnost informovat o rizicích spotřebních výrobků). Vůči tomu od 13. prosince 2024 dopadá přímo použitelné **nařízení (EU) 2023/988** o obecné bezpečnosti výrobků (GPSR), které zákon č. 102/2001 Sb. z větší části nahrazuje.
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [IV.ÚS 1791/12](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1791-12_1) — 9. 12. 2013
+  > „Nejvyšší soud se v rámci svého odůvodnění věnoval i otázce rozsahu instruktážní povinnosti vyplývající z ustanovení § 9 odst. 1 zákona č. 634/1992 Sb., o ochraně spotřebitele, kdy dospěl k závěru, že je třeba hledat přiměřenou rovnováhu mezi ochranou spotřebitele a reálnými možnostmi prodávajícího. … Za takové situace nelze tedy lpět na tom, aby vzniklá riziková situace byla v návodu popsána dopodrobna, neboť každý návod musí být především funkční, zaměřený na hypotetická typová rizika a typové vady"
+- *NSS* [3 A 143/2014 - 66](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/524035) — 8. 3. 2017
+  > „Rozsah instruktážní povinnosti vyplývající z ustanovení § 9 odst. 1 zákona č. 634/1992 Sb. a jeho limity stanovené v § 9 odst. 2 větě druhé citovaného zákona je třeba vyložit s ohledem na konkrétní okolnosti jednotlivého případu, zejména povahy toho kterého výrobku a … je přitom třeba aplikovat princip proporcionality, tj. klást na výrobce pouze požadavky rozumné, přiměřené okolnostem"
 
 #### F. Kazuistika
 
@@ -1593,6 +1614,11 @@ Cena musí být u zboží uvedena viditelně jako konečná a tam, kde to předp
 > *(2) Odstavec 1 se nepoužije pro výrobky, které podléhají rychlé zkáze, nebo pro výrobky s krátkou dobou spotřeby.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [25 Ad 15/2024 - 48](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/741773) — 3. 4. 2025
+  > „Z výše provedeného výkladu … plyne, že smyslem shora citovaného ustanovení není zahltit spotřebitele informacemi. Jinak řečeno uvedené ustanovení ukládá povinnost při oznámení o snížení ceny zřetelně uvést nejnižší cenu, za kterou byl daný výrobek nabízen a prodáván v období 30 dnů před slevou. Sleva z této nejnižší ceny musí být zřetelně určena tak, aby spotřebitel dostal srozumitelnou a jasnou informaci"
 
 #### Pravidlo „30 dní" — klíčová novinka Omnibus
 

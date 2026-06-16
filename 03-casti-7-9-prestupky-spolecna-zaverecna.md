@@ -851,6 +851,13 @@ Souběžně s vlastním rozhodnutím o odnětí oprávnění je MPO povinno info
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [9 Ans 11/2013 - 66](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/630241) — 9. 1. 2014
+  > „subjekty dle § 25 odst. 2 zákona o ochraně spotřebitele mají otevřený přístup k soudu, kde se mohou domoci na jiném subjektu zdržení se protiprávního jednání ve věci ochrany spotřebitelů, uplatnění takové žaloby přitom není žádným právním institutem limitováno natolik, aby se dalo hovořit, že nejde o efektivní prostředek ochrany práv. Ostatně soudní řízení je samotnou směrnicí předpokládáno jako plnohodnotná možnost naplnění požadavku směrnice"
+- *NSS* [9 As 134/2013 - 55](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/630242) — 23. 1. 2014
+  > „Cítí-li se být stěžovatel dotčen materiálním stavem poškození kolektivních práv spotřebitelů, jak tvrdí, má možnost podat příslušnou zápůrčí žalobu u civilního soudu, splňuje-li podmínky § 25 odst. 2 písm. a) zákona o ochraně spotřebitele"
+
 #### Numerus clausus aktivních legitimovaných (odst. 1)
 
 § 25 odst. 1 zakotvuje **uzavřený okruh osob** legitimovaných k podání zástupné žaloby — oprávnění má **výhradně právnická osoba zapsaná na seznam**. Fyzická osoba ani neevidovaná právnická osoba zástupnou žalobu podat nemůže, byť by jinak měla oprávněný zájem. Toto omezení vychází z čl. 4 směrnice 2020/1828 a má dvojí funkci:
