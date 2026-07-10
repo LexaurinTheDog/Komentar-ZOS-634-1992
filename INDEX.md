@@ -17,6 +17,10 @@
 ## EU acquis
 UCPD 2005/29/ES, ADR 2013/11/EU, SGD 2019/771, DCD 2019/770, CPC 2017/2394, Omnibus 2019/2161, Representative Actions 2020/1828.
 
+## Právní modality
+
+- [PRAVNI-MODALITY.md](PRAVNI-MODALITY.md) — výklad příkazů, zákazů, dovolení, zmocnění, oprávnění a povinností, domněnek a fikcí použitých v předpisu.
+
 ## Zásady z místní judikatury
 
 - [ZASADY.md](ZASADY.md) — právní zásady a judikatorní teze extrahované výhradně z místní složky `judikatura/`, bez mazání existujících citací.
