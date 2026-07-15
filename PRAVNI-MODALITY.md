@@ -145,3 +145,147 @@ Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativ
 | Zmocnění | rozhodne; orgán může | [§ 2](https://e-sbirka.gov.cz/sb/1992/634#par_2); [§ 24g](https://e-sbirka.gov.cz/sb/1992/634#par_24g); [§ 24h](https://e-sbirka.gov.cz/sb/1992/634#par_24h); [§ 24i](https://e-sbirka.gov.cz/sb/1992/634#par_24i) |
 | Oprávnění a povinnost | je povinen; právo na; je oprávněn | [§ 3](https://e-sbirka.gov.cz/sb/1992/634#par_3); [§ 5a](https://e-sbirka.gov.cz/sb/1992/634#par_5a); [§ 5c](https://e-sbirka.gov.cz/sb/1992/634#par_5c); [§ 7](https://e-sbirka.gov.cz/sb/1992/634#par_7); [§ 9](https://e-sbirka.gov.cz/sb/1992/634#par_9) |
 | Domněnky, fikce a účinkové konstrukce | považuje se za; má se za to | [§ 5](https://e-sbirka.gov.cz/sb/1992/634#par_5); [§ 5a](https://e-sbirka.gov.cz/sb/1992/634#par_5a); [§ 5b](https://e-sbirka.gov.cz/sb/1992/634#par_5b); [§ 7](https://e-sbirka.gov.cz/sb/1992/634#par_7); [§ 20b](https://e-sbirka.gov.cz/sb/1992/634#par_20b) |
+
+---
+
+<!-- VYKLAD-RIHA-MODALITY -->
+## Systematické zpracování právních modalit (rozšířený výklad)
+
+> Rozšířený, systematicky členěný rozbor modalit v předpisu zákon č. 634/1992 Sb., o ochraně spotřebitele (ZOS) — doplňuje výše uvedený přehled. Klasifikace je provedena na doslovném znění citovaném v repu; judikatorní ilustrace pocházejí výhradně z místních zdrojů (složka [judikatura/](judikatura/README.md)). Souvislost se zásadami viz [ZASADY.md](ZASADY.md).
+
+### Teorie právních modalit — nauka
+
+Právní modality vyjadřují způsob, jakým norma spojuje s určitým jednáním svůj deontický status. Nauka rozlišuje **objektivní (deontické) modality**, které se týkají jednání jako takového a jimiž zákonodárce jednání buď ukládá, nebo vylučuje, nebo je ponechává na vůli adresáta — jde o **příkaz** (jednání je nařízeno), **zákaz** (jednání je vyloučeno) a **dovolení** (jednání je právem aprobováno, avšak nevynucováno). Zvláštní postavení mají **zmocnění** (kompetenční normy): ty neukládají chování v úzkém smyslu, nýbrž zakládají *pravomoc* orgánu veřejné moci autoritativně jednat (vydat rozhodnutí, uložit povinnost, provádět dozor). V ZOS mají zmocnění dominantní podíl právě ve druhé (dozorové a přeshraniční) části zákona.
+
+Vedle toho stojí **subjektivní modality**, tj. párové kategorie **oprávnění** a **povinnost**. Ty jsou vztahové (korelativní): oprávnění jedné osoby zpravidla odpovídá povinnost osoby jiné (např. právu spotřebitele odstoupit dle § 5d odst. 1 odpovídá vázanost prodávajícího tímto projevem vůle; povinnosti prodávajícího poskytnout součinnost dle § 20s odst. 1 odpovídá oprávnění dozorového orgánu ji vyžadovat). ZOS přitom spojuje soukromoprávní oprávnění spotřebitele s veřejnoprávními povinnostmi podnikatele a dozorovými kompetencemi státu do jednoho ochranného mechanismu.
+
+**Normativní (deontické) výrazy** jsou jazykové ukazatele modality. Příkaz signalizují obraty „je povinen", „musí", „zasílají"; zákaz „nesmí", „se zakazuje", „se nezpoplatňuje", „nemá odkladný účinek"; dovolení „lze", „může", „si může vyžádat"; zmocnění „provádí [orgán]", „je oprávněn požadovat", „vyzve … odmítne", „lze uložit pokutu"; oprávnění „má právo", „je oprávněno poskytovat". Táž slovesa (zejména „může") mohou nést různý modální náboj podle toho, zda míří na soukromou osobu (dovolení/oprávnění) nebo na orgán (zmocnění).
+
+**Domněnky a fikce** nejsou modalitami jednání, nýbrž technikami zacházení s tvrzením a důkazem. **Vyvratitelná domněnka** (praesumptio iuris tantum; výrazy „má se za to", „považují se za") přenáší důkazní břemeno na stranu, jíž svědčí opak (§ 7 odst. 2, § 5c odst. 2). **Nevyvratitelná domněnka / fikce** (praesumptio iuris et de iure; výrazy „se považuje za", legální „za … se považuje") stanoví právně závazný stav bez možnosti důkazu opaku (§ 20o, § 20v, § 24j odst. 3). Právě těmito nástroji ZOS opakovaně obrací důkazní břemeno ve prospěch spotřebitele nebo stabilizuje průběh mimosoudního řízení.
+
+### Příkaz
+
+Příkazy v ZOS zakládají aktivní povinnosti konat — jádro veřejnoprávní regulace prodeje. Adresátem je buď podnikatel (poctivost prodeje, informační povinnosti), nebo — ve druhé části zákona — dozorový či styčný orgán (lhůty a formy v ADR, přeshraniční výměna informací). Příkaz je nejtěsněji spjat se zásadou ochrany slabší strany a s ní korelujícím principem odborné péče: prodávající musí aktivně naplnit standard, jehož nedodržení je přestupkem.
+
+Typickými normativními výrazy jsou „je povinen", „musí" a v procesních ustanoveních též indikativní „zasílají"/„vyrozumí", jimiž zákon ukládá orgánu konání ve stanovené lhůtě. Charakteristická je vazba příkazu na časový prvek (lhůty 90 dnů, 24 měsíců, „bezodkladně"), který činí povinnost přezkoumatelnou a vynutitelnou.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 3 odst. 1 | je povinen | „Prodávající je povinen" | Základní katalog veřejnoprávních povinností poctivosti prodeje. |
+| § 9 odst. 1 | je povinen řádně informovat | „je povinen řádně informovat spotřebitele o způsobu použití a údržby výrobku" | Obecná informační povinnost k bezpečnému užívání výrobku. |
+| § 20t odst. 1 | musí být ukončeno | „Mimosoudní řešení spotřebitelského sporu musí být ukončeno do 90 dnů od jeho zahájení." | Lhůta zajišťující rychlost a předvídatelnost ADR. |
+| § 20u odst. 3 | musí mít písemnou formu | „Dohoda podle odstavce 1 písm. a) musí mít písemnou formu." | Konstitutivní forma úspěšného výstupu ADR. |
+| § 24e odst. 1 | zasílají … bezodkladně | „zasílají Ústřednímu styčnému úřadu bezodkladně informace" | Povinnost bezodkladné výměny varovných informací (CPC). |
+| § 24g odst. 6 | vyrozumí | „vyrozumí dotčený subjekt, že o něm požadoval údaje podle odstavce 2" | Ex post povinnost informovat o průlomu bankovního tajemství. |
+
+- *ÚS* [IV.ÚS 1791/12](judikatura/US-IV-S-1791-12.md) — usnesení, 9. 12. 2013
+  > „Nejvyšší soud se v rámci svého odůvodnění věnoval i otázce rozsahu instruktážní povinnosti vyplývající z ustanovení § 9 odst. 1 zákona č. 634/1992 Sb., o ochraně spotřebitele, kdy dospěl k závěru, že je třeba hledat přiměřenou rovnováhu mezi ochranou spotřebitele a reálnými možnostmi prodávajícího."
+
+### Zákaz
+
+Zákaz vylučuje určité jednání zcela; jeho porušení bývá v ZOS bez dalšího přestupkem. Zákazy tvoří ochranné jádro první části zákona (generální zákaz nekalých praktik, zákaz diskriminace, zákaz padělků, zákaz nadměrných poplatků a nátlakového inkasa) a promítají se i do procesní části (bezplatnost ADR, vyloučení odkladného účinku). Vyjadřují zásadu ochrany spotřebitele v její nejsilnější, přímo vynutitelné podobě.
+
+Normativně se zákaz projevuje obraty „nesmí", „se zakazuje" a v procesních ustanoveních též negativně formulovaným pravidlem („se nezpoplatňuje", „nemá odkladný účinek"). Zvláště generální klauzule § 4 odst. 4 pokrývá zákaz ve všech fázích rozhodování spotřebitele, čímž vytváří základ transpozice směrnice o nekalých obchodních praktikách (UCPD).
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 3 odst. 2 | nesmí požadovat | „nesmí po spotřebiteli v souvislosti s použitým způsobem placení požadovat poplatek převyšující přímé náklady" | Zákaz příplatku za platební metodu (čl. 19 směrnice 2011/83/EU). |
+| § 4 odst. 4 | se zakazuje | „po učinění rozhodnutí se zakazuje" | Generální zákaz nekalých praktik ve všech fázích rozhodování. |
+| § 6 | nesmí diskriminovat | „nesmí při prodeji výrobků nebo poskytování služeb spotřebitele diskriminovat" | Veřejnoprávní zákaz nedůvodného rozlišování spotřebitelů. |
+| § 8 | se zakazuje | „prodávat a skladovat výrobky porušující některá práva duševního vlastnictví" | Administrativní postih celého řetězce padělků. |
+| § 20b odst. 1 | nesmí požadovat ani přijmout | „nesmí během této akce nebo před uplynutím lhůty sedmi dnů od uzavření smlouvy požadovat ani přijmout plnění" | Protinátlakové cooling-off opatření na předváděcích akcích. |
+| § 20w odst. 1 | se nezpoplatňuje | „Mimosoudní řešení spotřebitelských sporů se nezpoplatňuje." | Garance bezplatného přístupu k ADR. |
+| § 24h | nemá odkladný účinek | „Odvolání proti tomuto rozhodnutí nemá odkladný účinek." | Okamžitá účinnost příkazu zdržet se jednání. |
+
+- *NSS* [4 As 1/2014 - 28](judikatura/NSS-4-As-1-2014-28.md) — rozsudek, 30. 10. 2014
+  > „Diskriminací spotřebitele podle § 6 zákona č. 634/1992 Sb., o ochraně spotřebitele, je třeba rozumět takové obchodní praktiky, které při srovnatelných transakcích nedůvodně znevýhodňují některé spotřebitele před jinými"
+- *NSS* [30 A 147/2019 - 43](judikatura/NSS-30-A-147-2019-43.md) — rozsudek, 10. 6. 2020
+  > „jde o součást její provozovny a žalobkyni tíží objektivní odpovědnost za porušení právních předpisů při její podnikatelské činnosti"
+
+### Dovolení
+
+Dovolení aprobuje jednání, aniž je nařizuje: adresát *smí*, ale nemusí. V ZOS má dvojí podobu. U spotřebitele jde o volbu formy uplatnění práva (§ 20n odst. 4 — rovnocenné formy podání návrhu na ADR), čímž se prosazuje princip nízkoprahovosti mimosoudního řešení. U dozorového orgánu má „může" povahu blízkou zmocnění — otevírá orgánu pravomoc (vyžádat údaje od banky, nařídit zdržení se jednání), jejíž využití spočívá na správním uvážení vázaném účelem a proporcionalitou.
+
+Normativně dovolení signalizují „lze", „může", „si může vyžádat". U orgánu je typické, že dovolení („může nařídit", „si může vyžádat") je zákonem provázáno s podmínkami a zárukami (účel zjištění pachatele, ex post vyrozumění, vyloučení odkladného účinku), takže operativní pravomoc je vyvážena kontrolními mechanismy.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 20n odst. 4 | lze podat | „Návrh lze podat písemně nebo ústně do protokolu anebo elektronicky prostřednictvím on-line formuláře" | Rovnocenné formy podání návrhu (nízkoprahovost ADR). |
+| § 24g odst. 2 | si může … vyžádat | „si může pouze za účelem zjištění toho, zda došlo nebo dochází k protiprávnímu jednání, a kdo je spáchal, vyžádat od banky" | Zákonný průlom bankovního tajemství k ztotožnění pachatele. |
+| § 24h | může … nařídit … aby se … zdržela | „nařídit osobě, která se protiprávního jednání dopouští, aby se tohoto jednání zdržela" | Operativní pravomoc cease and desist při trvajícím jednání. |
+
+### Zmocnění
+
+Zmocnění (kompetenční normy) zakládají pravomoc orgánu veřejné moci autoritativně jednat. V ZOS tvoří páteř druhé části zákona: svěřují ČOI generální dozor, MPO roli styčného úřadu, dozorovým orgánům pravomoc přenést důkazní břemeno, uložit pokutu či nařídit odstranění protiprávního on-line obsahu. Vyjadřují zásadu legality výkonu veřejné moci (orgán smí činit jen to, co mu zákon výslovně svěří) a zároveň princip účinného vynucování spotřebitelského práva.
+
+Normativní výrazy jsou zde rozmanité: indikativní „provádí Česká obchodní inspekce", „je Ministerstvo průmyslu a obchodu"; kombinace pravomoci a povinnosti „vyzve … odmítne"; sankční „lze uložit pokutu"; a průlomové „je oprávněn požadovat", „může uložit povinnost". Řada zmocnění (§ 5c odst. 1) přitom bezprostředně souvisí s domněnkami (§ 5c odst. 2) — pravomoc požadovat důkaz je funkčně propojena s domněnkou nesprávnosti nedoloženého tvrzení.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 5c odst. 1 | je oprávněn požadovat | „Dozorový orgán je oprávněn požadovat po prodávajícím, aby ve správním řízení prokázal správnost skutkových tvrzení" | Pravomoc přenést na prodávajícího důkazní břemeno o pravdivosti tvrzení. |
+| § 20q odst. 1 | vyzve … odmítne | „vyzve Česká obchodní inspekce nebo pověřený subjekt navrhovatele k jejich doplnění ve lhůtě 15 dnů" | Pravomoc i povinnost vyzvat k odstranění vad návrhu a odmítnout jej. |
+| § 23 odst. 1 | provádí Česká obchodní inspekce | „Dozor nad dodržováním povinností stanovených tímto zákonem provádí Česká obchodní inspekce" | Generální (subsidiární) dozorová působnost ČOI. |
+| § 24a odst. 2 | lze uložit pokutu | „Za přestupek podle odstavce 1 lze uložit pokutu do 100 000 Kč." | Zmírněný sankční režim pro drobné pěstitele a chovatele. |
+| § 24d odst. 1 | je Ministerstvo průmyslu a obchodu | „Ústředním styčným úřadem pro přeshraniční spolupráci je Ministerstvo průmyslu a obchodu." | Určení jediného styčného úřadu ČR pro CPC. |
+| § 24i odst. 1 | může … uložit povinnost | „uložit povinnost odstranit nebo znepřístupnit protiprávní obsah informací přístupných na on-line rozhraní" | Krajní nástroj proti závadnému on-line obsahu. |
+
+- *NSS* [9 A 211/2016 - 125](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/429403) — rozsudek, 9. 10. 2019
+  > „obrácené důkazní břemeno je zakotveno také např. v ust. § 5c zákona č. 634/1992 Sb., o ochraně spotřebitele, podle něhož je dozorový orgán oprávněn požadovat po prodávajícím, aby ve správním řízení prokázal správnost tvrzení v souvislosti s obchodní praktikou"
+
+### Oprávnění a povinnost
+
+Oprávnění a povinnost jsou korelativní subjektivní modality a v ZOS je smysluplné vykládat je společně: téměř každé oprávnění spotřebitele nebo oprávněné osoby má svůj protějšek v povinnosti podnikatele nebo v pravomoci orgánu. **Oprávnění** přiznává adresátovi právně chráněnou možnost domáhat se určitého plnění či ochrany (odstoupení dle § 5d odst. 1, podání návrhu na ADR dle § 20p, zachování soudní cesty dle § 20r písm. g], aktivní legitimace k zástupné žalobě dle § 25 odst. 1, poskytování varování ESC ČR dle § 24j odst. 1). **Povinnost** naopak ukládá konání či zdržení se, jehož porušení je sankcionováno (zdržet se zneužívajících ujednání dle § 7 odst. 1, součinnost s ČOI dle § 20s odst. 1, transparenční povinnost oprávněné osoby dle § 25h, rozšíření povinností na neoprávněné podnikatele dle § 27).
+
+Normativní výrazy oprávnění jsou „má právo", „může podat", „je oprávněno poskytovat", „není dotčeno právo"; povinnosti pak „je povinen", „je povinna", „mají … i osoby". Řada ustanovení kombinuje obojí v jednom institutu (zástupné žaloby: oprávnění § 25 odst. 1 vs. povinnost § 25h), čímž zákon vyvažuje přiznaná práva s odpovídajícími transparenčními a součinnostními břemeny.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 5d odst. 1 | může odstoupit | „odstoupit od smlouvy ve lhůtě 90 dnů ode dne uzavření smlouvy" | Soukromoprávní nárok dotčeného spotřebitele (odstoupení/sleva). |
+| § 20p | může podat návrh … nejpozději do 1 roku | „Navrhovatel může podat návrh u České obchodní inspekce nebo pověřeného subjektu nejpozději do 1 roku ode dne, kdy uplatnil své právo" | Právo na ADR omezené prekluzivní roční lhůtou. |
+| § 20r písm. g) | není dotčeno právo … soudní cestou | „zahájením mimosoudního řešení spotřebitelského sporu není dotčeno právo stran sporu domáhat se ochrany svých práv a oprávněných zájmů soudní cestou" | Garance soudní ochrany vedle ADR (doplňková povaha). |
+| § 24j odst. 1 | je oprávněno poskytovat | „Evropské spotřebitelské centrum Česká republika je oprávněno poskytovat" | Zákonné oprávnění ESC ČR poskytovat externí varování (CPC). |
+| § 25 odst. 1 | má právnická osoba | „Oprávnění podávat zástupné žaloby má právnická osoba zařazená na seznam oprávněných osob." | Aktivní legitimace k zástupné žalobě (numerus clausus). |
+| § 7 odst. 1 | je povinen zdržet se | „Prodávající je povinen zdržet se ve smlouvách uzavíraných se spotřebitelem užití zneužívajícího ujednání" | Veřejnoprávní rovina zákazu zneužívajících ujednání. |
+| § 20s odst. 1 | je povinen | „Prodávající je povinen ve lhůtě 15 pracovních dnů od doručení vyrozumění podle § 20r poskytnout" | Součinnostní povinnost prodávajícího v ADR. |
+| § 25h | je povinna … veřejně poskytovat | „je povinna na svých internetových stránkách veřejně poskytovat informace o své činnosti týkající se podávání zástupných žalob" | Trvalá transparenční povinnost oprávněné osoby. |
+| § 27 | mají … i osoby | „mají i osoby, které provozují činnosti uvedené v § 2 odst. 1 písm. b) až e) bez příslušného oprávnění" | Rozšíření povinností i na neoprávněné podnikatele. |
+
+- *NSS* [9 As 134/2013 - 55](judikatura/NSS-9-As-134-2013-55.md) — rozsudek, 23. 1. 2014
+  > „Cítí-li se být stěžovatel dotčen materiálním stavem poškození kolektivních práv spotřebitelů, jak tvrdí, má možnost podat příslušnou zápůrčí žalobu u civilního soudu, splňuje-li podmínky § 25 odst. 2 písm. a) zákona o ochraně spotřebitele"
+
+### Domněnky a fikce
+
+ZOS soustavně užívá domněnek a fikcí jako důkazně-procesních nástrojů ve prospěch spotřebitele a plynulosti řízení. **Vyvratitelné domněnky** obracejí důkazní břemeno: neprokáže-li prodávající opak, platí zákonem předpokládaný stav (adhezní povaha ujednání dle § 7 odst. 2; nesprávnost nedoložených reklamních tvrzení dle § 5c odst. 2, funkčně navázaná na zmocnění § 5c odst. 1). **Fikce** (nevyvratitelné konstrukce) pak stanoví právní stav bez ohledu na skutečnost: zahájení ADR se považuje za dohodu o mimosoudním jednání se stavícím účinkem na promlčení (§ 20o), písemnost se považuje za doručenou i při neseznámení z důvodů na straně adresáta (§ 20v), a legální fikce bezdlužnosti (§ 24j odst. 3) definuje splnění podmínky výhradně absencí evidovaného nedoplatku.
+
+Normativní výrazy odlišují oba typy: vyvratitelnou domněnku signalizují „má se za to" a „považují se za"; fikci pak „se považuje za" a legální „za … se považuje". Rozhraní mezi domněnkou a fikcí je přitom v ZOS praktické — určuje, zda je proti zákonnému předpokladu přípustný důkaz opaku, a tím i míru ochrany spotřebitele.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 5c odst. 2 | považují se za nesprávná | „považují se skutková tvrzení za nesprávná" | Sankční domněnka nepravdivosti nedoloženého tvrzení. |
+| § 7 odst. 2 | má se za to | „Neprokáže-li prodávající opak, má se za to, že ujednání bylo sepsáno předem" | Vyvratitelná domněnka adhezní povahy ujednání. |
+| § 20o | se považuje za | „Zahájení mimosoudního řešení spotřebitelského sporu se považuje za uzavření dohody o mimosoudním jednání" | Fikce dohody stavící promlčecí lhůtu. |
+| § 20v | považuje se za doručenou | „Písemnost se považuje za doručenou i v případě, že se adresát o doručení z důvodů okolností na jeho straně nedozvěděl" | Fikce doručení bránící procesním obstrukcím. |
+| § 24j odst. 3 | se … považuje | „Za bezdlužnou se pro účely tohoto zákona považuje osoba, která nemá evidován nedoplatek" | Legální fikce bezdlužnosti jako podmínky oprávnění. |
+
+### Modality v systému předpisu — jak se v klíčových institutech kombinují
+
+Význam modalit se plně projeví teprve v jejich kombinaci uvnitř jednotlivých institutů ZOS (kotveno výhradně na položky klasifikace):
+
+- **Nekalé obchodní praktiky.** Institut kombinuje generální **zákaz** (§ 4 odst. 4 „se zakazuje") se **zmocněním** dozorového orgánu požadovat důkaz (§ 5c odst. 1 „je oprávněn požadovat"), navazující **domněnkou** nesprávnosti nedoloženého tvrzení (§ 5c odst. 2 „považují se skutková tvrzení za nesprávná") a soukromoprávním **oprávněním** dotčeného spotřebitele (§ 5d odst. 1 „může odstoupit"). Veřejnoprávní zákaz je tak doplněn autonomním nárokem a procesním nástrojem obráceného důkazního břemene.
+- **Zneužívající ujednání.** Veřejnoprávní **povinnost** zdržet se (§ 7 odst. 1 „je povinen zdržet se") je posílena vyvratitelnou **domněnkou** adhezní povahy (§ 7 odst. 2 „má se za to"), která přesouvá důkaz individuálního sjednání na prodávajícího.
+- **Mimosoudní řešení sporů (ADR).** Zde se soustřeďuje nejširší modální spektrum: **dovolení** volby formy návrhu (§ 20n odst. 4 „lze podat"), **oprávnění** navrhovatele časově omezené prekluzí (§ 20p) a zachování soudní cesty (§ 20r písm. g]), **zmocnění** orgánu vyzvat a odmítnout (§ 20q odst. 1), **povinnost** součinnosti prodávajícího (§ 20s odst. 1), **příkazy** ke lhůtě a formě (§ 20t odst. 1, § 20u odst. 3), **fikce** dohody a doručení (§ 20o, § 20v) a **zákaz** zpoplatnění (§ 20w odst. 1). Modality tu společně zajišťují nízkoprahovost, rychlost a bezplatnost řízení.
+- **Dozor a přeshraniční spolupráce (CPC).** Generální **zmocnění** ČOI (§ 23 odst. 1) a MPO (§ 24d odst. 1) je doplněno **příkazem** k bezodkladné výměně informací (§ 24e odst. 1), **dovolením** vyžádat bankovní údaje (§ 24g odst. 2) provázaným **příkazem** ex post vyrozumět (§ 24g odst. 6), operativním **dovolením/příkazem** zdržet se se **zákazem** odkladného účinku (§ 24h), **zmocněním** k zásahu do on-line obsahu (§ 24i odst. 1), **oprávněním** ESC ČR (§ 24j odst. 1) a legální **fikcí** bezdlužnosti (§ 24j odst. 3).
+- **Zástupné žaloby.** **Oprávnění** podat žalobu (§ 25 odst. 1 „má právnická osoba") je vyváženo trvalou **povinností** transparentnosti (§ 25h „je povinna … veřejně poskytovat").
+- **Poctivost a bezpečnost prodeje.** Základ tvoří **příkazy** (§ 3 odst. 1, § 9 odst. 1) a **zákazy** (§ 3 odst. 2, § 6, § 8), jejichž osobní rozsah rozšiřuje **povinnost** dopadající i na neoprávněné podnikatele (§ 27).
+
+### Přehledová tabulka — modalita → typické normativní výrazy → reprezentativní ustanovení
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+| --- | --- | --- |
+| Příkaz | je povinen; musí; zasílají; vyrozumí | § 3 odst. 1, § 9 odst. 1, § 20t odst. 1, § 20u odst. 3, § 24e odst. 1, § 24g odst. 6 |
+| Zákaz | nesmí; se zakazuje; se nezpoplatňuje; nemá odkladný účinek | § 3 odst. 2, § 4 odst. 4, § 6, § 8, § 20b odst. 1, § 20w odst. 1, § 24h |
+| Dovolení | lze; může; si může vyžádat | § 20n odst. 4, § 24g odst. 2, § 24h |
+| Zmocnění | provádí [orgán]; je oprávněn požadovat; vyzve … odmítne; lze uložit pokutu; může uložit povinnost | § 5c odst. 1, § 20q odst. 1, § 23 odst. 1, § 24a odst. 2, § 24d odst. 1, § 24i odst. 1 |
+| Oprávnění | může; má právo/má právnická osoba; je oprávněno poskytovat; není dotčeno právo | § 5d odst. 1, § 20p, § 20r písm. g), § 24j odst. 1, § 25 odst. 1 |
+| Povinnost | je povinen; je povinna; mají … i osoby | § 7 odst. 1, § 20s odst. 1, § 25h, § 27 |
+| Domněnka / fikce | má se za to; považují se za; se považuje za; za … se považuje | § 5c odst. 2, § 7 odst. 2, § 20o, § 20v, § 24j odst. 3 |
