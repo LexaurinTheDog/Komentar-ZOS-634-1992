@@ -1,0 +1,319 @@
+<!-- LEGAL-REVISION-REPORT:BEGIN id=749b20d2358fdf416add generator=2026-07-17.4 -->
+# Revizní zpráva — 17. 7. 2026
+
+## Rozsah doplnění
+
+- Naplánované revizní bloky: **95**.
+- Bloky z kurátorovaných záznamů: **0**.
+- Provenienční koncepty bez věcné revize: **95**.
+- Jednotky místního předpisu bez komentářového kotevního nadpisu: **5**.
+- Diagnostická upozornění: **0**.
+
+## Metoda a omezení
+
+Generátor zachovává každý původní bajt a pouze vkládá označené bloky. Automaticky ověřuje identitu a znění místního předpisového zdroje. Bez kurátorovaného záznamu nevytváří doktrinální závěry, nepřiřazuje judikaturu ani literaturu a blok ponechává ve stavu `koncept`. Označení `revidováno` vyžaduje nejméně dvě deklarovaná kola kontroly a existující místní soubory ke všem ověřovaným rozhodnutím.
+
+## Doplněné jednotky
+
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 1; marker `a84b4cdce25ff6af4f9f`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 2; marker `305b54a7eae784794f21`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 3; marker `718bf1e50bb4b1be87ed`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 3a; marker `48fcf3b7daf0cc359de8`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 3b; marker `fed4448b9a296cac4685`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 4; marker `e54516bcaff56b5b208c`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 5; marker `b7a807bd93d85b10e06c`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 5a; marker `d005706fb73ceeb19df9`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 5b; marker `526c0e236279520c2477`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 5c; marker `ec61d16e4cc2afba4bfa`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 5d; marker `092d5e1c5940e747fc38`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 6; marker `222f193cedfa008c696c`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 7; marker `a03d1dd2d9d699886fcf`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 7b; marker `7012ae72f204433e8b56`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 8; marker `4c03fdf36e487cda7449`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 9; marker `9a9005fc472100ec6ae2`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 10; marker `8a8cf2d28567ef8a1354`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 10a; marker `24939ad4424adb91b864`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 11; marker `456826dfa31ce31816c4`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 11a; marker `dfe2a79a994c53bfd3c7`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 11b; marker `c81b2e94db6eae519737`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 12; marker `22351ed76210b569d3e8`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 12a; marker `404d2dbecf7b5707a82d`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 13; marker `46661a222d927cab66ad`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 14; marker `0f6f296622a541195cd3`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 14a; marker `8add262494b8b5e34607`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 15; marker `f07c049e5403ae92edd3`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 16; marker `7c6802f921f1acc1a5a7`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 18b; marker `18069adb594f5e87a605`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 18a; marker `66b4b243a9fc45c8bc3a`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 18c; marker `c76e139ac3daa5b9e496`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 18; marker `d60adfcdafe100b57b7e`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 17; marker `e30156de48b4308def3b`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 19; marker `dbf438c97e23f9c17a13`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20; marker `1a53011a0de889cec192`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20a; marker `7463eac366d1d0948cb0`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20b; marker `8226b3fc73235c6b57fe`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20c; marker `7779a1af9033302f7294`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20d; marker `9a44279cf0a9ed51dc94`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20e; marker `b4c5796a3ff8381fe37f`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20f; marker `7f9dc23b3eeced0b8d50`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20g; marker `29bf39276172d09eaff1`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20i; marker `c6c085d5303b917c5376`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20j; marker `3361a9e0c07c7bcdadbe`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20k; marker `93c8ca594c1adc908099`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20l; marker `ae4d609dd589a77b7fc5`; koncept — pouze provenience.
+- `01-casti-1-3-uvodni-povinnosti-zakaz-praktik.md` — § 20m; marker `5430b3eb445a34f1f278`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20n; marker `ec2ca82349c1f8978caa`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20o; marker `d00064f7a1596450c6db`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20p; marker `6b4e83bd0528d610a1cf`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20q; marker `71a59e0e348ac1b44ced`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20r; marker `ab3dbd0fdc19523ef263`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20s; marker `6ac8e9f8ddbc913f5879`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20t; marker `666c0081850a4f1a46e7`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20u; marker `0008604104d10761d746`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20v; marker `3842ec71aa52e3301b81`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20w; marker `3d1d15d34316c14ff561`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20x; marker `1d517e45e267f8911d9e`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20y; marker `e6b5cd61d8d78b4be45e`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20z; marker `f4086b0b32e157fd711e`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 20za; marker `40a5c13aa9e98f8a0aa8`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23; marker `4a1d81e6675787871368`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23a; marker `ebc08bbee05a58d0274f`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23b; marker `9ccd7f7049cd4727f732`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23c; marker `359b37e1ce1e0f0784b6`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23d; marker `8f9bc8f812e61a187ddb`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23e; marker `c6e734a2191693eb07ee`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23f; marker `fe898dec812984b2911f`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23g; marker `79f47a0c1bfc2dab5172`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 23h; marker `776205ed8d931b94c513`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 24; marker `bb95af713c31564e131e`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 24a; marker `be4c1dbe9d774d4d3627`; koncept — pouze provenience.
+- `02-casti-4-6-reklamace-prodej-dozor.md` — § 24b; marker `fb30b2b1978cfd1e581c`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24c; marker `5041e80e3a677df6a0dc`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24d; marker `b4b42f359c3dcde6eca5`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24e; marker `9c27e9ee88ee84728907`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24f; marker `2ac44c4c503d718a01ab`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24g; marker `8e04797f83ad4346dc25`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24h; marker `c98fbf59cecb81c30456`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24i; marker `7b458fd1b2c44bbc1421`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24j; marker `c74134fff6dd58d6eaf6`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24k; marker `9753c6ad129763928034`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 24l; marker `03306e02d2d00473f726`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25; marker `35e07f7e5f03c99c4db5`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25a; marker `3b1336ac67ef9fdea348`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25b; marker `bcfd4db99c8579a59ec2`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25c; marker `aa620b904b2b216a92fc`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25d; marker `ebc65a32d80b00330afd`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25e; marker `927a2b5de73f9a73db33`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25f; marker `7901ebc9aef55dc267b8`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25g; marker `25facac084794fabacb0`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 25h; marker `26bda2275e298b786bb7`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 27; marker `5dae69d0a65a05b84e0a`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 28a; marker `22560dc454016f611da1`; koncept — pouze provenience.
+- `03-casti-7-9-prestupky-spolecna-zaverecna.md` — § 29; marker `158e8b3cfa82c695584e`; koncept — pouze provenience.
+
+## Citace označené jako neověřené
+
+- § 1: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 2: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 3: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 3a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 3b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 4: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 5: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 5a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 5b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 5c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 5d: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 6: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 7: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 7b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 8: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 9: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 10: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 10a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 11: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 11a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 11b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 12: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 12a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 13: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 14: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 14a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 15: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 16: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 18b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 18a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 18c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 18: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 17: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 19: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20d: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20e: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20f: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20g: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20i: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20j: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20k: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20l: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20m: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20n: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20o: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20p: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20q: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20r: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20s: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20t: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20u: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20v: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20w: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20x: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20y: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20z: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 20za: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23d: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23e: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23f: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23g: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 23h: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24d: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24e: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24f: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24g: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24h: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24i: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24j: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24k: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 24l: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25c: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25d: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25e: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25f: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25g: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 25h: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 27: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 28a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- § 29: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+
+## Otevřené otázky
+
+- Bez kotevního nadpisu: 634/1992 Sb., § 8a.
+- Bez kotevního nadpisu: 634/1992 Sb., § 20h.
+- Bez kotevního nadpisu: 634/1992 Sb., Příloha 1.
+- Bez kotevního nadpisu: 634/1992 Sb., Příloha 2.
+- Bez kotevního nadpisu: 634/1992 Sb., Příloha 3.
+
+## Návrhy commit messages
+
+`komentar(doplnění): přidat revizní bloky z místních zdrojů (2026-07-17)`
+- `komentar(§ 1): doplnit provenienční revizní koncept`
+- `komentar(§ 2): doplnit provenienční revizní koncept`
+- `komentar(§ 3): doplnit provenienční revizní koncept`
+- `komentar(§ 3a): doplnit provenienční revizní koncept`
+- `komentar(§ 3b): doplnit provenienční revizní koncept`
+- `komentar(§ 4): doplnit provenienční revizní koncept`
+- `komentar(§ 5): doplnit provenienční revizní koncept`
+- `komentar(§ 5a): doplnit provenienční revizní koncept`
+- `komentar(§ 5b): doplnit provenienční revizní koncept`
+- `komentar(§ 5c): doplnit provenienční revizní koncept`
+- `komentar(§ 5d): doplnit provenienční revizní koncept`
+- `komentar(§ 6): doplnit provenienční revizní koncept`
+- `komentar(§ 7): doplnit provenienční revizní koncept`
+- `komentar(§ 7b): doplnit provenienční revizní koncept`
+- `komentar(§ 8): doplnit provenienční revizní koncept`
+- `komentar(§ 9): doplnit provenienční revizní koncept`
+- `komentar(§ 10): doplnit provenienční revizní koncept`
+- `komentar(§ 10a): doplnit provenienční revizní koncept`
+- `komentar(§ 11): doplnit provenienční revizní koncept`
+- `komentar(§ 11a): doplnit provenienční revizní koncept`
+- `komentar(§ 11b): doplnit provenienční revizní koncept`
+- `komentar(§ 12): doplnit provenienční revizní koncept`
+- `komentar(§ 12a): doplnit provenienční revizní koncept`
+- `komentar(§ 13): doplnit provenienční revizní koncept`
+- `komentar(§ 14): doplnit provenienční revizní koncept`
+- `komentar(§ 14a): doplnit provenienční revizní koncept`
+- `komentar(§ 15): doplnit provenienční revizní koncept`
+- `komentar(§ 16): doplnit provenienční revizní koncept`
+- `komentar(§ 18b): doplnit provenienční revizní koncept`
+- `komentar(§ 18a): doplnit provenienční revizní koncept`
+- `komentar(§ 18c): doplnit provenienční revizní koncept`
+- `komentar(§ 18): doplnit provenienční revizní koncept`
+- `komentar(§ 17): doplnit provenienční revizní koncept`
+- `komentar(§ 19): doplnit provenienční revizní koncept`
+- `komentar(§ 20): doplnit provenienční revizní koncept`
+- `komentar(§ 20a): doplnit provenienční revizní koncept`
+- `komentar(§ 20b): doplnit provenienční revizní koncept`
+- `komentar(§ 20c): doplnit provenienční revizní koncept`
+- `komentar(§ 20d): doplnit provenienční revizní koncept`
+- `komentar(§ 20e): doplnit provenienční revizní koncept`
+- `komentar(§ 20f): doplnit provenienční revizní koncept`
+- `komentar(§ 20g): doplnit provenienční revizní koncept`
+- `komentar(§ 20i): doplnit provenienční revizní koncept`
+- `komentar(§ 20j): doplnit provenienční revizní koncept`
+- `komentar(§ 20k): doplnit provenienční revizní koncept`
+- `komentar(§ 20l): doplnit provenienční revizní koncept`
+- `komentar(§ 20m): doplnit provenienční revizní koncept`
+- `komentar(§ 20n): doplnit provenienční revizní koncept`
+- `komentar(§ 20o): doplnit provenienční revizní koncept`
+- `komentar(§ 20p): doplnit provenienční revizní koncept`
+- `komentar(§ 20q): doplnit provenienční revizní koncept`
+- `komentar(§ 20r): doplnit provenienční revizní koncept`
+- `komentar(§ 20s): doplnit provenienční revizní koncept`
+- `komentar(§ 20t): doplnit provenienční revizní koncept`
+- `komentar(§ 20u): doplnit provenienční revizní koncept`
+- `komentar(§ 20v): doplnit provenienční revizní koncept`
+- `komentar(§ 20w): doplnit provenienční revizní koncept`
+- `komentar(§ 20x): doplnit provenienční revizní koncept`
+- `komentar(§ 20y): doplnit provenienční revizní koncept`
+- `komentar(§ 20z): doplnit provenienční revizní koncept`
+- `komentar(§ 20za): doplnit provenienční revizní koncept`
+- `komentar(§ 23): doplnit provenienční revizní koncept`
+- `komentar(§ 23a): doplnit provenienční revizní koncept`
+- `komentar(§ 23b): doplnit provenienční revizní koncept`
+- `komentar(§ 23c): doplnit provenienční revizní koncept`
+- `komentar(§ 23d): doplnit provenienční revizní koncept`
+- `komentar(§ 23e): doplnit provenienční revizní koncept`
+- `komentar(§ 23f): doplnit provenienční revizní koncept`
+- `komentar(§ 23g): doplnit provenienční revizní koncept`
+- `komentar(§ 23h): doplnit provenienční revizní koncept`
+- `komentar(§ 24): doplnit provenienční revizní koncept`
+- `komentar(§ 24a): doplnit provenienční revizní koncept`
+- `komentar(§ 24b): doplnit provenienční revizní koncept`
+- `komentar(§ 24c): doplnit provenienční revizní koncept`
+- `komentar(§ 24d): doplnit provenienční revizní koncept`
+- `komentar(§ 24e): doplnit provenienční revizní koncept`
+- `komentar(§ 24f): doplnit provenienční revizní koncept`
+- `komentar(§ 24g): doplnit provenienční revizní koncept`
+- `komentar(§ 24h): doplnit provenienční revizní koncept`
+- `komentar(§ 24i): doplnit provenienční revizní koncept`
+- `komentar(§ 24j): doplnit provenienční revizní koncept`
+- `komentar(§ 24k): doplnit provenienční revizní koncept`
+- `komentar(§ 24l): doplnit provenienční revizní koncept`
+- `komentar(§ 25): doplnit provenienční revizní koncept`
+- `komentar(§ 25a): doplnit provenienční revizní koncept`
+- `komentar(§ 25b): doplnit provenienční revizní koncept`
+- `komentar(§ 25c): doplnit provenienční revizní koncept`
+- `komentar(§ 25d): doplnit provenienční revizní koncept`
+- `komentar(§ 25e): doplnit provenienční revizní koncept`
+- `komentar(§ 25f): doplnit provenienční revizní koncept`
+- `komentar(§ 25g): doplnit provenienční revizní koncept`
+- `komentar(§ 25h): doplnit provenienční revizní koncept`
+- `komentar(§ 27): doplnit provenienční revizní koncept`
+- `komentar(§ 28a): doplnit provenienční revizní koncept`
+- `komentar(§ 29): doplnit provenienční revizní koncept`
+
+<!-- LEGAL-REVISION-REPORT:END id=749b20d2358fdf416add -->

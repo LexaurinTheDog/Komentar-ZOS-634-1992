@@ -66,6 +66,52 @@ Spolupráce probíhá nejen mezi členskými státy EU, ale i s orgány **stát�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=5041e80e3a677df6a0dc generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24c
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Tato část upravuje postup správních orgánů při přeshraniční spolupráci s orgány jiných členských států Evropské unie a Evropského hospodářského prostoru při uplatňování přímo použitelného předpisu Evropské unie upravujícího spolupráci mezi orgány příslušnými pro vymáhání dodržování právních předpisů v oblasti ochrany spotřebitele50), a za tímto účelem upravuje působnost správních orgánů, jakož i další ustanovení, která slouží pro uplatňování tohoto předpisu Evropské unie.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5041e80e3a677df6a0dc -->
+
 ### § 24d — Ústřední styčný úřad a příslušné orgány
 
 > **§ 24d**
@@ -226,6 +272,116 @@ Při každém přeshraničním podnětu nejprve identifikujte dotčený unijní 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=b4b42f359c3dcde6eca5 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24d — Ústřední styčný úřad a příslušné orgány
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ústředním styčným úřadem pro přeshraniční spolupráci je Ministerstvo průmyslu a obchodu. Ústřední styčný úřad zajišťuje koordinaci správních orgánů při uplatňování nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]] a plní informační povinnosti vůči Evropské komisi.
+>
+> (2) Správními orgány příslušnými k uplatňování nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]] ve smyslu jeho čl. 3 bodu 1 (dále jen „příslušný orgán“) jsou na základě oprávnění k výkonu dozoru založeného tímto zákonem nebo oprávnění k výkonu kontroly založeného jiným zákonem
+>
+> - a) Česká obchodní inspekce,
+>
+> - b) Státní zemědělská a potravinářská inspekce,
+>
+> - c) krajské hygienické stanice,
+>
+> - d) Státní veterinární správa,
+>
+> - e) obecní živnostenské úřady,
+>
+> - f) krajské živnostenské úřady,
+>
+> - g) Český úřad pro zkoušení zbraní a střeliva,
+>
+> - h) Česká národní banka,
+>
+> - i) Státní ústav pro kontrolu léčiv,
+>
+> - j) Energetický regulační úřad,
+>
+> - k) Český telekomunikační úřad,
+>
+> - l) Úřad pro ochranu osobních údajů,
+>
+> - m) celní úřady,
+>
+> - n) Rada pro rozhlasové a televizní vysílání,
+>
+> - o) Ministerstvo zdravotnictví,
+>
+> - p) Ústav pro státní kontrolu veterinárních biopreparátů a léčiv,
+>
+> - q) Ústřední kontrolní a zkušební ústav zemědělský,
+>
+> - r) Drážní úřad,
+>
+> - s) Úřad pro civilní letectví,
+>
+> - t) Státní plavební správa,
+>
+> - u) dopravní úřady,
+>
+> - v) Ministerstvo financí,
+>
+> - w) Ministerstvo pro místní rozvoj.
+>
+> (3) Příloha č. 3 tohoto zákona stanoví působnost příslušných orgánů pro konkrétní oblasti upravené předpisy Evropské unie uvedené v příloze nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]].
+>
+> (4) Správním orgánem, prostřednictvím kterého probíhá vzájemná komunikace mezi ústředním styčným úřadem a příslušnými orgány při plnění jejich úkolů vyplývajících z nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]] (dále jen „koordinující orgán“), a to i pokud jde o rozdělování takových úkolů mezi příslušné orgány, je
+>
+> - a) Ministerstvo zdravotnictví, jde-li o plnění úkolů krajských hygienických stanic podle odstavce 2 písm. c),
+>
+> - b) Ministerstvo průmyslu a obchodu, jde-li o plnění úkolů obecních živnostenských úřadů podle odstavce 2 písm. e), s výjimkou oblasti upravené předpisem Evropské unie uvedeným pod číslem 25 přílohy nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]], a úkolů krajských živnostenských úřadů podle odstavce 2 písm. f),
+>
+> - c) Generální ředitelství cel, jde-li o plnění úkolů celních úřadů podle odstavce 2 písm. m),
+>
+> - d) Ministerstvo pro místní rozvoj, jde-li o plnění úkolů obecních živnostenských úřadů podle odstavce 2 písm. e) pro oblast upravenou předpisem Evropské unie uvedeným pod číslem 25 přílohy nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]], a
+>
+> - e) Ministerstvo dopravy, jde-li o plnění úkolů dopravních úřadů podle odstavce 2 písm. u).
+>
+> (5) Při plnění úkolů vyplývajících z nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]] si ústřední styčný úřad, koordinující orgány a příslušné orgány poskytují veškerou potřebnou součinnost.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- akt EU 2017/2394 (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b4b42f359c3dcde6eca5 -->
+
 ### § 24e — Informační povinnosti vůči ústřednímu styčnému úřadu
 
 > **§ 24e**
@@ -286,6 +442,56 @@ Informační povinnosti podle § 24e jsou dvoukanálové: operativní varování
 **Typicky rozhodné důkazy / podklady:** kontrolní protokol, dokumentace přeshraničního dopadu, záznam o odeslání informace MPO s datací.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=9c27e9ee88ee84728907 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24e
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Příslušné orgány a koordinující orgány zasílají Ústřednímu styčnému úřadu bezodkladně informace podle čl. 8 nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]].
+>
+> (2) Příslušné orgány a koordinující orgány zasílají Ústřednímu styčnému úřadu ve lhůtě jím stanovené informace podle čl. 37 nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]].
+>
+> (3) Ústřední styčný úřad předává informace podle odstavců 1 a [[#§ 2|2]] Evropské komisi ve lhůtách stanovených v čl. 8 a čl. 37 nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- akt EU 2017/2394 (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9c27e9ee88ee84728907 -->
 
 ### § 24f — Procesní rámec kontrolní činnosti
 
@@ -354,6 +560,52 @@ K této kaskádě přistupují **doplňkové pravomoci § 24g až § 24i**, kter
 **Typicky rozhodné důkazy / podklady:** kontrolní protokol, důkazy přeshraničního dopadu (jazykové mutace, doručovací zóny, měny, zahraniční stížnosti), korespondence v síti CPC.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=2ac44c4c503d718a01ab generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24f
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> V rámci kontroly dodržování právních předpisů a za účelem postihování protiprávního jednání, kterým se pro účely této části rozumí protiprávní jednání uvnitř Evropské unie51), rozsáhlé protiprávní jednání52) nebo rozsáhlé protiprávní jednání s unijním rozměrem53) (dále jen „protiprávní jednání“), postupují příslušné orgány podle kontrolního řádu, [[správního řádu|správního řádu]] a jiných právních předpisů54). Kromě pravomocí vyplývajících z těchto právních předpisů využívají také pravomoci podle § 24g až 24i.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 24g
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2ac44c4c503d718a01ab -->
 
 ### § 24g — Vyžadování údajů a dokumentů; přístup k bankovním údajům
 
@@ -462,6 +714,66 @@ Mimořádně důležitá záruka: do **24 měsíců ode dne podání žádosti**
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=8e04797f83ad4346dc25 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24g
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Příslušný orgán před zahájením kontroly a v jejím průběhu je oprávněn požadovat jen údaje nebo dokumenty, které jsou nezbytné ke zjištění toho, zda došlo nebo dochází k protiprávnímu jednání, a kdo je spáchal, a to v jakémkoli formátu nebo formě a bez ohledu na médium, na kterém jsou uloženy, nebo místo, kde jsou uloženy. Toto oprávnění má příslušný orgán vůči osobě, u které lze důvodně předpokládat, že s požadovanými údaji nebo dokumenty nakládá. Tím není dotčena povinnost mlčenlivosti, jež byla uložena nebo uznána jiným právním předpisem.
+>
+> (2) Příslušný orgán si může pouze za účelem zjištění toho, zda došlo nebo dochází k protiprávnímu jednání, a kdo je spáchal, vyžádat od banky, spořitelního a úvěrního družstva a zahraniční banky vykonávající na území České republiky činnost prostřednictvím své pobočky (dále jen „banka“)
+>
+> - a) číslo účtu nebo jiný jedinečný identifikátor účtu,
+>
+> - b) údaje o majiteli účtu a zmocněnci, který byl nebo je oprávněn nakládat s peněžními prostředky na účtu.
+>
+> (3) Oprávnění podle odstavce 2 se vztahuje pouze na údaje, které jsou nezbytné ke ztotožnění osoby odpovědné za protiprávní jednání. Příslušný orgán je oprávněn vymezit v žádosti časové období, k němuž se požadované údaje vztahují.
+>
+> (4) Žádost o poskytnutí údajů podle odstavců 2 a [[#§ 3|3]] podává příslušný orgán prostřednictvím ústředního styčného úřadu. Žádost musí obsahovat odůvodnění, v němž bude popsáno splnění podmínek podle odstavce 2. Příslušný orgán odpovídá za správnost údajů uvedených v jím podané žádosti.
+>
+> (5) Ústřední styčný úřad ověří, zda žádost splňuje podmínky podle odstavců 2 až 4. V případě splnění těchto podmínek předá ústřední styčný úřad žádost bance. Banka bezodkladně poskytne údaje podle odstavců 2 a [[#§ 3|3]] příslušnému orgánu.
+>
+> (6) Příslušný orgán do 24 měsíců ode dne podání žádosti podle odstavce 2 vyrozumí dotčený subjekt, že o něm požadoval údaje podle odstavce 2.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 3
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8e04797f83ad4346dc25 -->
+
 ### § 24h — Příkaz zdržet se protiprávního jednání
 
 > **§ 24h**
@@ -527,6 +839,52 @@ Nesplnění příkazu vydaného podle § 24h je samostatným **přestupkem podle
 **Typicky rozhodné důkazy / podklady:** záznamy hovorů či objednávek, skripty kampaně, stížnosti spotřebitelů, monitoring jednání po doručení příkazu.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c98fbf59cecb81c30456 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24h
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Dochází-li k protiprávnímu jednání, může příslušný orgán rozhodnutím nařídit osobě, která se protiprávního jednání dopouští, aby se tohoto jednání zdržela. Odvolání proti tomuto rozhodnutí nemá odkladný účinek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c98fbf59cecb81c30456 -->
 
 ### § 24i — Odstranění a znepřístupnění protiprávního obsahu z on-line rozhraní
 
@@ -603,6 +961,54 @@ Volba opatření se řídí principem proporcionality a subsidiarity. Souběh s 
 **Typicky rozhodné důkazy / podklady:** odborné posouzení nebezpečnosti, dokumentace on‑line rozhraní, doklady o marném postupu vůči pachateli, korespondence s poskytovatelem služby.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=7b458fd1b2c44bbc1421 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24i
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Hrozí-li riziko závažné újmy společným zájmům spotřebitelů55) a nelze-li ochrany zájmů spotřebitele dosáhnout jinak, může příslušný orgán rozhodnutím tomu, kdo jednal protiprávně, uložit povinnost odstranit nebo znepřístupnit protiprávní obsah informací přístupných na on-line rozhraní56).
+>
+> (2) Hrozí-li riziko závažné újmy společným zájmům spotřebitelů a nelze-li ochrany zájmů spotřebitele dosáhnout jinak, příslušný orgán může rozhodnutím uložit poskytovateli služby informační společnosti podle právního předpisu upravujícího některé služby informační společnosti57), aby v případě zjištění protiprávního obsahu ukládaných informací nebo protiprávního jednání neprodleně odstranil nebo až do doby zjednání nápravy omezil přístup nebo znepřístupnil takové informace anebo zobrazil varování pro spotřebitele přistupující k on-line rozhraní.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7b458fd1b2c44bbc1421 -->
 
 ### Oprávnění dalších subjektů — Evropské spotřebitelské centrum (§§ 24j–24l)
 
@@ -703,6 +1109,76 @@ Oprávnění k externím varováním je dostupné dvoukolejně: ESC ČR je má e
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=c74134fff6dd58d6eaf6 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24j
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Evropské spotřebitelské centrum Česká republika je oprávněno poskytovat příslušným orgánům členských států Evropské unie nebo Evropského hospodářského prostoru a Evropské komisi externí varování podle čl. 27 nařízení Evropského parlamentu a Rady (EU) [[2017/2394|2017/2394]] (dále jen „externí varování“).
+>
+> (2) Oprávnění poskytovat příslušným orgánům členských států Evropské unie nebo Evropského hospodářského prostoru a Evropské komisi externí varování Ministerstvo průmyslu a obchodu udělí právnické osobě, jejímž hlavním účelem v souladu se zakladatelským právním jednáním je ochrana zájmů spotřebitelů a která
+>
+> - a) byla založena v souladu s právními předpisy České republiky,
+>
+> - b) aktivně působí v oblasti ochrany spotřebitelů alespoň po dobu 2 let,
+>
+> - c) není založena za účelem vytváření zisku,
+>
+> - d) je bezdlužná a
+>
+> - e) vyhotovila a uložila do sbírky listin veřejného rejstříku výroční zprávy nebo obdobné zprávy o její činnosti alespoň za poslední 2 uplynulá účetní období, z nichž vyplývá splnění podmínky podle písmene b).
+>
+> (3) Za bezdlužnou se pro účely tohoto zákona považuje osoba, která nemá evidován nedoplatek,
+>
+> - a) u orgánů Finanční správy České republiky,
+>
+> - b) u orgánů Celní správy České republiky,
+>
+> - c) na pojistném a na penále na veřejné [[zdravotní pojištění|zdravotní pojištění]], nebo
+>
+> - d) na pojistném a na penále na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti.
+>
+> (4) Bezdlužnost podle odstavce 3 se prokazuje potvrzením příslušného finančního úřadu, příslušného celního úřadu, příslušné zdravotní pojišťovny a příslušné územní správy sociálního zabezpečení, které nesmí být starší než 30 kalendářních dnů přede dnem podání žádosti o vydání oprávnění.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- akt EU 2017/2394 (výslovně uvedeno v místním znění)
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c74134fff6dd58d6eaf6 -->
+
 ### § 24k — Informování Evropské komise a oznamovací povinnost
 
 > **§ 24k**
@@ -755,6 +1231,54 @@ Oprávnění k externím varováním je dostupné dvoukolejně: ESC ČR je má e
 **Typicky rozhodné důkazy / podklady:** potvrzení o bezdlužnosti, platné stanovy, datovaná oznámení MPO, doklad o notifikaci Komisi.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=9753c6ad129763928034 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24k
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ministerstvo průmyslu a obchodu informuje Evropskou komisi o právnické osobě oprávněné poskytovat externí varování, a to bezodkladně po nabytí právní moci rozhodnutí o udělení oprávnění.
+>
+> (2) Právnická osoba bezodkladně informuje Ministerstvo průmyslu a obchodu o jakýchkoliv okolnostech, které by mohly mít vliv na platnost jejího oprávnění, zejména o tom, že přestala splňovat podmínky podle § 24j odst. 2 písm. a) až e).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 24j
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9753c6ad129763928034 -->
 
 ### § 24l — Kontrola a odnětí oprávnění
 
@@ -828,6 +1352,56 @@ Souběžně s vlastním rozhodnutím o odnětí oprávnění je MPO povinno info
 **Typicky rozhodné důkazy / podklady:** text varování a jeho podklady, výzva MPO a reakce na ni, doklady o opakovanosti, rozhodnutí o odnětí s odůvodněním diskrece.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=03306e02d2d00473f726 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 24l
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ministerstvo průmyslu a obchodu kontroluje, zda právnická osoba, které bylo uděleno oprávnění, splňuje podmínky podle § 24j odst. 2 písm. a) až e). Pokud zjistí, že oprávněná právnická osoba podmínky nesplňuje, rozhodne o odnětí jejího oprávnění.
+>
+> (2) Pokud Ministerstvo průmyslu a obchodu zjistí, že externí varování poskytovaná oprávněnou právnickou osobou nejsou správná, aktuální nebo přesná, vyzve právnickou osobu k bezodkladnému zjednání nápravy. Shledá-li Ministerstvo průmyslu a obchodu, že právnická osoba výzvu ke zjednání nápravy nesplnila, může rozhodnout o odnětí jejího oprávnění poskytovat externí varování. Ministerstvo průmyslu a obchodu rozhodne o odnětí oprávnění, pokud oprávněná právnická osoba poskytuje nesprávná, neaktuální nebo nepřesná externí varování opakovaně.
+>
+> (3) Rozhodne-li Ministerstvo průmyslu a obchodu o odnětí oprávnění podle odstavce 1 nebo [[#§ 2|2]], bezodkladně po nabytí právní moci tohoto rozhodnutí informuje Evropskou komisi o tom, že daná právnická osoba již není oprávněna poskytovat externí varování.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 24j, § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=03306e02d2d00473f726 -->
 
 ## ČÁST OSMÁ — Oprávnění podávat zástupné žaloby (§§ 25–25h)
 
@@ -913,6 +1487,58 @@ Před jakoukoli úvahou o zástupné žalobě ověřte zápis: pro vnitrostátn�
 **Typicky rozhodné důkazy / podklady:** výpis z českého, resp. evropského seznamu oprávněných osob, zakladatelské právní jednání žalobce, doklad o trvání zápisu.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=35e07f7e5f03c99c4db5 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25 — Úvodní ustanovení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Oprávnění podávat zástupné žaloby má právnická osoba zařazená na seznam oprávněných osob.
+>
+> (2) Seznamem oprávněných osob se rozumí seznam vedený
+>
+> - a) Evropskou komisí, na který se na základě seznamů z jednotlivých členských států zařazují osoby oprávněné podávat zástupné žaloby i v jiném členském státě Evropské unie nebo v jiném státě, který je smluvním státem Dohody o Evropském hospodářském prostoru, než který je k podávání zástupných žalob určil (dále jen „evropský seznam oprávněných osob“), nebo
+>
+> - b) Ministerstvem průmyslu a obchodu podle tohoto zákona (dále jen „český seznam oprávněných osob“).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=35e07f7e5f03c99c4db5 -->
 
 ### § 25a — Podmínky zápisu na český seznam oprávněných osob
 
@@ -1013,6 +1639,68 @@ Zápis na český seznam vyžaduje sedm kumulativních podmínek; těžištěm p
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=3b1336ac67ef9fdea348 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25a — Český seznam oprávněných osob
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ministerstvo průmyslu a obchodu zapíše do českého seznamu oprávněných osob právnickou osobu, pokud
+>
+> - a) byla založena v souladu s právními předpisy České republiky,
+>
+> - b) aktivně působí v oblasti ochrany zájmů spotřebitelů po dobu alespoň 12 měsíců,
+>
+> - c) její účel vyplývající ze zakladatelského právního jednání dokládá, že má oprávněný zájem na ochraně zájmů spotřebitelů,
+>
+> - d) nebyla založena za účelem vytváření zisku,
+>
+> - e) proti ní nebylo vydáno rozhodnutí o úpadku,
+>
+> - f) je nezávislá a není ovlivňována jinými osobami, které mají hospodářský zájem na podání zástupné žaloby, s výjimkou spotřebitelů, přičemž má za tímto účelem zavedeny postupy umožňující předcházet takovému vlivu, jakož i střetu zájmů mezi jejími zájmy, zájmy případného poskytovatele financování a zájmy spotřebitelů, a
+>
+> - g) na svých internetových stránkách jednoduše a srozumitelně informuje veřejnost o skutečnostech dokládajících splnění podmínek uvedených v písmenech a) až f), o svých zdrojích financování obecně, o své organizační a členské struktuře a o svém účelu a činnostech.
+>
+> (2) Ministerstvo průmyslu a obchodu zveřejňuje český seznam oprávněných osob na svých internetových stránkách spolu s odkazem na internetové stránky evropského seznamu oprávněných osob a oznámí Evropské komisi adresu internetové stránky, na které je přístupný český seznam oprávněných osob.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3b1336ac67ef9fdea348 -->
+
 ### § 25b — Zápis (řízení o zápisu)
 
 > **§ 25b**
@@ -1089,6 +1777,64 @@ Odst. 4 obsahuje pozoruhodnou procesní zvláštnost: rozhodnutí o nezapsání 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=bcfd4db99c8579a59ec2 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25b — Zápis
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Zápis do českého seznamu oprávněných osob se provádí na žádost právnické osoby. Žádost se podává písemně a obsahuje také účel právnické osoby vyplývající ze zakladatelského právního jednání a odkaz na její internetové stránky.
+>
+> (2) Splňuje-li žadatel podmínky podle § 25a odst. 1, zapíše Ministerstvo průmyslu a obchodu nejpozději do 2 měsíců ode dne podání žádosti do českého seznamu oprávněných osob o žadateli
+>
+> - a) jeho název, sídlo a identifikační číslo, bylo-li přiděleno,
+>
+> - b) jeho účel vyplývající ze zakladatelského právního jednání a
+>
+> - c) odkaz na jeho internetové stránky.
+>
+> (3) O zápisu Ministerstvo průmyslu a obchodu žadatele vyrozumí nejpozději do 7 dnů ode dne jeho provedení.
+>
+> (4) Nejsou-li splněny podmínky podle § 25a odst. 1, Ministerstvo průmyslu a obchodu nejpozději do 2 měsíců ode dne podání žádosti rozhodne o tom, že žadatel nesplňuje některou z předepsaných podmínek a žadatele do českého seznamu oprávněných osob nezapíše. Toto rozhodnutí může být prvním úkonem v řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 25a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=bcfd4db99c8579a59ec2 -->
+
 ### § 25c — Kontaktní místo a kontrola
 
 > **§ 25c**
@@ -1150,6 +1896,54 @@ Výsledek kontroly nemusí vést automaticky k výmazu — kontrolu lze ukončit
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=aa620b904b2b216a92fc generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25c — Kontaktní místo a kontrola
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ministerstvo průmyslu a obchodu je kontaktním místem pro účely prověření trvání existence podmínek podle § 25a odst. 1, pokud jde o právnické osoby zapsané na český seznam oprávněných osob58).
+>
+> (2) Ministerstvo průmyslu a obchodu alespoň jednou za 5 let zkontroluje, zda právnické osoby uvedené v českém seznamu oprávněných osob splňují podmínky podle § 25a odst. 1 písm. b) až g). Takovou kontrolu ve vztahu k vybrané právnické osobě provede Ministerstvo průmyslu a obchodu také tehdy, navrhne-li to Evropská komise nebo příslušný orgán z jiného členského státu Evropské unie nebo Evropského hospodářského prostoru.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 25a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=aa620b904b2b216a92fc -->
+
 ### § 25d — Oznamovací povinnost
 
 > **§ 25d**
@@ -1201,6 +1995,52 @@ Oznamovací povinnost podle § 25d je trvalá a týká se jak evidenčních úda
 **Typicky rozhodné důkazy / podklady:** datovaná oznámení MPO, výpis z veřejného rejstříku, insolvenční rejstřík, zápisy orgánů spolku.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ebc65a32d80b00330afd generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25d — Oznamovací povinnost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Zapsaná právnická osoba oznámí bez zbytečného odkladu Ministerstvu průmyslu a obchodu změnu údajů zapsaných v českém seznamu oprávněných osob, nebo že přestala splňovat některou z podmínek podle § 25a odst. 1 písm. b) až g).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 25a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ebc65a32d80b00330afd -->
 
 ### § 25e — Změna zápisu údajů
 
@@ -1258,6 +2098,56 @@ Aktualizaci seznamu zajišťují dva paralelní mechanismy: doložená žádost 
 **Typicky rozhodné důkazy / podklady:** výpis z veřejného rejstříku, zápis z jednání orgánu spolku, žádost s přílohami, záznam o vyrozumění.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=927a2b5de73f9a73db33 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25e — Změna zápisu údajů
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ministerstvo průmyslu a obchodu provede změnu zápisu údajů v českém seznamu oprávněných osob, pokud o to zapsaná právnická osoba požádá a doloží změnu zapsaných údajů. Ustanovení § 25b odst. 4 se použije obdobně.
+>
+> (2) Neodpovídá-li stav zapsaný v českém seznamu oprávněných osob skutečnosti, Ministerstvo průmyslu a obchodu provede změnu zápisu údajů.
+>
+> (3) O změně zápisu údajů Ministerstvo průmyslu a obchodu vyrozumí zapsanou právnickou osobu do 7 dnů ode dne jejího provedení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 25b
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=927a2b5de73f9a73db33 -->
 
 ### § 25f — Výmaz
 
@@ -1330,6 +2220,58 @@ Výmaz je odstupňovaný: fakticita (zánik, žádost) → bez řízení; ztrát
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=7901ebc9aef55dc267b8 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25f — Výmaz
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> (1) Ministerstvo průmyslu a obchodu vymaže právnickou osobu z českého seznamu oprávněných osob, pokud zapsaná právnická osoba zanikne nebo pokud tato osoba o výmaz požádá.
+>
+> (2) Ministerstvo průmyslu a obchodu rozhodne o výmazu právnické osoby z českého seznamu oprávněných osob, pokud zapsaná právnická osoba nesplňuje některou z podmínek podle § 25a odst. 1 písm. b) až g).
+>
+> (3) Řízení o výmazu právnické osoby z českého seznamu oprávněných osob zahajuje Ministerstvo průmyslu a obchodu z moci úřední.
+>
+> (4) Lze-li důvod pro výmaz právnické osoby z českého seznamu oprávněných osob odstranit, vyzve Ministerstvo průmyslu a obchodu zapsanou právnickou osobu před zahájením řízení k jeho odstranění a poskytne jí k tomu přiměřenou lhůtu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 25a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7901ebc9aef55dc267b8 -->
+
 ### § 25g — Informování Evropské komise
 
 > **§ 25g**
@@ -1378,6 +2320,52 @@ Každý zápis, změna i výmaz musí být Komisi hlášeny neprodleně po práv
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o výmazu s doložkou právní moci, doklad o odeslání notifikace, výpis z evropského seznamu, odpověď kontaktního místa.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=25facac084794fabacb0 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25g — Informování Evropské komise
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Ministerstvo průmyslu a obchodu bez zbytečného odkladu informuje Evropskou komisi o zápisu, změně nebo výmazu údajů z českého seznamu oprávněných osob.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=25facac084794fabacb0 -->
 
 ### § 25h — Povinnost poskytovat informace o zástupných žalobách
 
@@ -1454,6 +2442,58 @@ Oprávněná osoba musí na webu vést průběžně aktualizovanou rubriku zást
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=26bda2275e298b786bb7 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 25h — Povinnost poskytovat informace o zástupných žalobách
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Právnická osoba uvedená v českém seznamu oprávněných osob je povinna na svých internetových stránkách veřejně poskytovat informace o své činnosti týkající se podávání zástupných žalob; právnická osoba je zejména povinna informovat o
+>
+> - a) zástupných žalobách, které se rozhodla podat,
+>
+> - b) stavu řízení o zástupných žalobách, které již u soudu podala, a
+>
+> - c) výsledku řízení o jí podaných zástupných žalobách, o nichž bylo již rozhodnuto.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=26bda2275e298b786bb7 -->
+
 ## ČÁST DEVÁTÁ — Společná a závěrečná ustanovení (§§ 27, 28a, 29)
 
 > Část devátá ZOS obsahuje tři velmi krátká, avšak systémově významná ustanovení. § 27 rozšiřuje **osobní rozsah** zákona i na osoby podnikající bez oprávnění; § 28a obsahuje **zmocnění** k vydání prováděcích vyhlášek o označování obuvi a křišťálového skla; § 29 stanoví **účinnost** zákona dnem vyhlášení (16. prosince 1992).
@@ -1529,6 +2569,52 @@ Z § 27 plyne, že **dozorové orgány** (zejména ČOI) mohou zasáhnout proti 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=5dae69d0a65a05b84e0a generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 27 — Ochrana spotřebitele při neoprávněném podnikání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Povinnosti prodávajících, výrobců, dovozců nebo dodavatelů mají i osoby, které provozují činnosti uvedené v § 2 odst. 1 písm. b) až e) bez příslušného oprávnění.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5dae69d0a65a05b84e0a -->
+
 ### § 28a — Zmocnění k vydání prováděcích vyhlášek
 
 > **§ 28a**
@@ -1596,6 +2682,58 @@ Obě prováděcí vyhlášky implementují **starší unijní směrnice** (z let
 **Typicky rozhodné důkazy / podklady:** vzorek výrobku a jeho označení, odborné stanovení materiálového složení, text vyhlášky a porovnání se zmocněním, unijní předloha.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=22560dc454016f611da1 generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 28a
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Ministerstvo průmyslu a obchodu stanoví vyhláškou
+>
+> - a) podrobnosti o způsobu označování obuvi údaji o materiálech použitých v jejích hlavních částech,
+>
+> - b) seznam druhů obuvi, které nemusí být označeny údaji o materiálech použitých v jejich hlavních částech,
+>
+> - c) podmínky pro určování jednotlivých druhů křišťálového skla včetně názvů těchto druhů, vlastností, které je charakterizují, jim přidaných symbolů a metod stanovení příslušných chemických a fyzikálních vlastností, jakož i pro označování výrobků z křišťálového skla včetně stanovení výrobků z křišťálového skla, které označování podléhají.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=22560dc454016f611da1 -->
 
 ### § 29 — Účinnost
 
@@ -1674,6 +2812,52 @@ Tento dynamický vývoj odráží **stálé prohlubování unijní harmonizace**
 **Typicky rozhodné důkazy / podklady:** časový řez znění zákona z právního informačního systému, dokumentace datace skutku, texty přechodných ustanovení novel.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=158e8b3cfa82c695584e generator=2026-07-17.4 source_sha256=3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2 -->
+#### Revizní doplnění k § 29 — Účinnost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 20. 8. 2025 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1992/634-1992 Zákon o ochraně spotřebitele.md`; identifikátor verze: `SB-1992-00634_2025-08-20`; SHA-256: `3c16ec323cac3693e9a9df492d4633ce6708b4851256bb983a7f2bce7b50a3e2`.
+
+##### Znění ustanovení
+
+> Tento zákon nabývá účinnosti dnem vyhlášení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=158e8b3cfa82c695584e -->
 
 ## Systémový závěr — místo Části sedmé, osmé a deváté v architektuře ZOS
 
