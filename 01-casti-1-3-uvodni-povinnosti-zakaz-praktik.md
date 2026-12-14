@@ -2024,7 +2024,7 @@ Skupina §§ 17–18c ukládá bodové povinnosti: hygienické obaly a sáčky v
 
 #### Třicetidenní lhůta — propadná pro nárok prodávajícího
 
-Nejvýznamnější praktické pravidlo: **uplyne-li 30 dnů marně**, vzniká spotřebiteli **automatické právo odstoupit od smlouvy nebo žádat slevu** (odst. 4). Toto právo je samostatným spotřebitelským právem, nezávislým na konkrétním důvodu vady. Soudní praxe (NS sp. zn. 33 Cdo 4286/2014, 33 Cdo 1356/2018 aj.) ustáleně potvrzuje, že 30denní lhůta běží od uplatnění reklamace, **i kdyby spotřebitel reklamovanou věc fyzicky nepředal** v okamžiku oznámení vady (postačí jednoznačné oznámení vady).
+Nejvýznamnější praktické pravidlo: **uplyne-li 30 dnů marně**, vzniká spotřebiteli **automatické právo odstoupit od smlouvy nebo žádat slevu** (odst. 4). Toto právo je samostatným spotřebitelským právem, nezávislým na konkrétním důvodu vady. Soudní praxe (NS sp. zn. 33 Cdo 2694/2016, 33 Cdo 1356/2018 aj.) ustáleně potvrzuje, že 30denní lhůta běží od uplatnění reklamace, **i kdyby spotřebitel reklamovanou věc fyzicky nepředal** v okamžiku oznámení vady (postačí jednoznačné oznámení vady).
 
 #### Digitální obsah — odkaz na § 2389a a násl. OZ
 
@@ -2046,7 +2046,7 @@ Pro digitální obsah a služby digitálního obsahu (transpozice směrnice (EU)
 - *Komentované ustanovení:* § 19 ZOS — přijetí reklamace v provozovně, písemné potvrzení o uplatnění, 30denní lhůta k vyřízení vč. informování spotřebitele, právo odstoupit/sleva po marném uplynutí, potvrzení o vyřízení.
 - *Související ustanovení téhož zákona:* § 13 (informace o reklamaci), § 24 (přestupky — nepřijetí reklamace, nevydání potvrzení, nedodržení lhůty).
 - *Související předpisy:* §§ 2158–2174b OZ (hmotná práva z vad; vytknutí do 2 let; § 2161 OZ — domněnka vadnosti při projevu vady do 1 roku, zde po 14 měsících nedopadá → důkazní břemeno spotřebitele); § 2172 OZ (místo uplatnění, osoba určená k opravě); § 2004 OZ (účinky odstoupení).
-- *Judikatura:* NS sp. zn. 33 Cdo 4286/2014 a 33 Cdo 1356/2018 (citováno v komentáři) — 30denní lhůta běží od jednoznačného uplatnění (vytknutí vady), i když věc nebyla současně fyzicky předána; vyřízením se rozumí i včasné informování spotřebitele.
+- *Judikatura:* NS sp. zn. 33 Cdo 2694/2016 a 33 Cdo 1356/2018 (citováno v komentáři) — 30denní lhůta běží od jednoznačného uplatnění (vytknutí vady), i když věc nebyla současně fyzicky předána; vyřízením se rozumí i včasné informování spotřebitele.
 
 **4. Subsumpce.** Odmítnutí přijetí reklamace v provozovně porušuje odst. 1 — výjimka pro „jinou osobu určenou k provedení opravy" se uplatní, jen byl-li servis spotřebiteli řádně určen (potvrzení, záruční list), což prodávající neprokázal. Nevydání potvrzení porušuje odst. 2. Vyřízení po 45 dnech bez dohody o delší lhůtě = marné uplynutí lhůty dle odst. 3; právo dle odst. 4 vzniklo 31. dnem a pozdější zamítnutí je nemůže odčinit.
 
